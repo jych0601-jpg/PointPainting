@@ -1,0 +1,8 @@
+Ubuntu 22.04.5 LTS
+NVIDIA GeForce RTX 3060 Laptop GPU, 580.173.02, 6144 MiB
+Python 3.11.15
+torch 2.7.0+cu128
+torchvision 0.22.0+cu128
+torch_cuda 12.8
+numpy 1.26.4
+opencv 4.10.0
