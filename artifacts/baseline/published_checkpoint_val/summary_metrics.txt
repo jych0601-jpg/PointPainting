@@ -1,0 +1,45 @@
+PointPainting / BiSeNetV2 quantitative evaluation
+==============================================================
+Split                     : val
+Number of images          : 20
+Device                    : cuda
+
+[Segmentation quality]
+Pixel Accuracy             : 93.77%
+Mean Accuracy              : 62.77%
+mIoU                       : 51.30%
+Frequency Weighted IoU     : 89.37%
+Macro Precision            : 71.82%
+Macro Recall               : 62.77%
+Macro F1 / Dice            : 64.07%
+Valid evaluated pixels     : 10,031,490
+GT-present classes         : 17/19
+
+[Efficiency]
+Parameters                 : 4.586 M
+Average inference latency  : 13.11 ms/image
+Throughput                 : 76.26 FPS
+Peak CUDA memory           : 226.37 MB
+
+[Per-class metrics]
+ID  Class                IoU    Prec.   Recall   F1/Dice    GT pixels
+------------------------------------------------------------------------------
+ 0  road              94.56%   98.88%   95.58%    97.20%    2,639,432
+ 1  sidewalk          42.71%   48.19%   78.97%    59.86%       92,474
+ 2  building          76.18%   83.67%   89.48%    86.48%      211,531
+ 3  wall              78.49%   94.56%   82.20%    87.95%      494,887
+ 4  fence             36.70%   46.00%   64.47%    53.69%      143,156
+ 5  pole              32.79%   66.00%   39.46%    49.39%       53,563
+ 6  traffic light     71.55%   98.03%   72.60%    83.42%       20,041
+ 7  traffic sign      38.38%   68.00%   46.84%    55.47%       11,541
+ 8  vegetation        91.73%   96.50%   94.89%    95.69%    3,557,918
+ 9  terrain           82.08%   85.48%   95.39%    90.16%      993,126
+10  sky               97.29%   98.73%   98.52%    98.63%    1,272,097
+11  person             9.15%   74.92%    9.44%    16.76%        2,469
+12  rider              4.81%   41.80%    5.16%     9.18%        1,532
+13  car               90.54%   94.12%   95.96%    95.03%      515,173
+14  truck             43.52%   66.89%   55.47%    60.65%       16,962
+15  bus                0.00%    0.00%    0.00%     0.00%        4,747
+16  train                 -%    0.00%    0.00%     0.00%            0
+17  motorcycle         0.00%    0.00%    0.00%     0.00%            0
+18  bicycle           33.00%   59.24%   42.69%    49.62%          841
