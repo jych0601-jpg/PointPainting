@@ -9,3 +9,7 @@ __pycache__/
 tensorboard/
 Videos/
 # .ipynb_checkpoints/
+
+# Generated training artifacts
+*.pth.tar
+events.out.tfevents.*

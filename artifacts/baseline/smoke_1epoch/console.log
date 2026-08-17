@@ -1,0 +1,109 @@
+******************* Start training from scratch *******************
+
+  0%|          | 0/90 [00:00<?, ?it/s]  1%|          | 1/90 [00:02<04:03,  2.73s/it]  2%|▏         | 2/90 [00:02<01:51,  1.26s/it]  3%|▎         | 3/90 [00:03<01:08,  1.27it/s]  4%|▍         | 4/90 [00:03<00:46,  1.84it/s]  6%|▌         | 5/90 [00:03<00:36,  2.31it/s]  7%|▋         | 6/90 [00:03<00:28,  2.92it/s]  8%|▊         | 7/90 [00:03<00:23,  3.55it/s]  9%|▉         | 8/90 [00:04<00:19,  4.12it/s] 10%|█         | 9/90 [00:04<00:17,  4.61it/s] 11%|█         | 10/90 [00:04<00:15,  5.01it/s] 12%|█▏        | 11/90 [00:04<00:15,  5.20it/s] 13%|█▎        | 12/90 [00:04<00:14,  5.34it/s] 14%|█▍        | 13/90 [00:04<00:14,  5.46it/s] 16%|█▌        | 14/90 [00:05<00:13,  5.57it/s] 17%|█▋        | 15/90 [00:05<00:13,  5.44it/s] 18%|█▊        | 16/90 [00:05<00:14,  5.25it/s] 19%|█▉        | 17/90 [00:05<00:14,  5.20it/s] 20%|██        | 18/90 [00:05<00:13,  5.34it/s] 21%|██        | 19/90 [00:06<00:13,  5.15it/s] 22%|██▏       | 20/90 [00:06<00:13,  5.33it/s] 23%|██▎       | 21/90 [00:06<00:12,  5.50it/s] 24%|██▍       | 22/90 [00:06<00:12,  5.62it/s] 26%|██▌       | 23/90 [00:06<00:11,  5.72it/s] 27%|██▋       | 24/90 [00:06<00:11,  5.79it/s] 28%|██▊       | 25/90 [00:07<00:11,  5.83it/s] 29%|██▉       | 26/90 [00:07<00:11,  5.74it/s] 30%|███       | 27/90 [00:07<00:11,  5.62it/s] 31%|███       | 28/90 [00:07<00:11,  5.57it/s] 32%|███▏      | 29/90 [00:07<00:12,  4.96it/s] 33%|███▎      | 30/90 [00:08<00:12,  4.90it/s] 34%|███▍      | 31/90 [00:08<00:12,  4.91it/s] 36%|███▌      | 32/90 [00:08<00:11,  5.21it/s] 37%|███▋      | 33/90 [00:08<00:10,  5.46it/s] 38%|███▊      | 34/90 [00:08<00:09,  5.61it/s] 39%|███▉      | 35/90 [00:08<00:09,  5.76it/s] 40%|████      | 36/90 [00:09<00:09,  5.78it/s] 41%|████      | 37/90 [00:09<00:09,  5.79it/s] 42%|████▏     | 38/90 [00:09<00:08,  6.10it/s] 43%|████▎     | 39/90 [00:09<00:08,  6.09it/s] 44%|████▍     | 40/90 [00:09<00:08,  6.04it/s] 46%|████▌     | 41/90 [00:09<00:08,  5.91it/s] 47%|████▋     | 42/90 [00:10<00:08,  6.00it/s] 48%|████▊     | 43/90 [00:10<00:07,  6.14it/s] 49%|████▉     | 44/90 [00:10<00:07,  6.06it/s] 50%|█████     | 45/90 [00:10<00:07,  5.92it/s] 51%|█████     | 46/90 [00:10<00:07,  5.90it/s] 52%|█████▏    | 47/90 [00:10<00:07,  5.94it/s] 53%|█████▎    | 48/90 [00:11<00:06,  6.00it/s] 54%|█████▍    | 49/90 [00:11<00:07,  5.69it/s] 56%|█████▌    | 50/90 [00:11<00:07,  5.67it/s] 57%|█████▋    | 51/90 [00:11<00:06,  5.62it/s] 58%|█████▊    | 52/90 [00:11<00:06,  5.71it/s] 59%|█████▉    | 53/90 [00:12<00:06,  5.74it/s] 60%|██████    | 54/90 [00:12<00:06,  5.65it/s] 61%|██████    | 55/90 [00:12<00:06,  5.66it/s] 62%|██████▏   | 56/90 [00:12<00:06,  5.35it/s] 63%|██████▎   | 57/90 [00:12<00:06,  5.43it/s] 64%|██████▍   | 58/90 [00:12<00:05,  5.45it/s] 66%|██████▌   | 59/90 [00:13<00:05,  5.24it/s] 67%|██████▋   | 60/90 [00:13<00:05,  5.36it/s] 68%|██████▊   | 61/90 [00:13<00:05,  5.47it/s] 69%|██████▉   | 62/90 [00:13<00:05,  5.49it/s] 70%|███████   | 63/90 [00:13<00:04,  5.62it/s] 71%|███████   | 64/90 [00:14<00:04,  5.59it/s] 72%|███████▏  | 65/90 [00:14<00:04,  5.59it/s] 73%|███████▎  | 66/90 [00:14<00:04,  5.59it/s] 74%|███████▍  | 67/90 [00:14<00:04,  5.61it/s] 76%|███████▌  | 68/90 [00:14<00:03,  5.56it/s] 77%|███████▋  | 69/90 [00:14<00:03,  5.60it/s] 78%|███████▊  | 70/90 [00:15<00:03,  5.77it/s] 79%|███████▉  | 71/90 [00:15<00:03,  5.36it/s] 80%|████████  | 72/90 [00:15<00:03,  5.50it/s] 81%|████████  | 73/90 [00:15<00:03,  5.51it/s] 82%|████████▏ | 74/90 [00:15<00:02,  5.55it/s] 83%|████████▎ | 75/90 [00:16<00:02,  5.61it/s] 84%|████████▍ | 76/90 [00:16<00:02,  5.66it/s] 86%|████████▌ | 77/90 [00:16<00:02,  5.68it/s] 87%|████████▋ | 78/90 [00:16<00:02,  5.63it/s] 88%|████████▊ | 79/90 [00:16<00:01,  5.66it/s] 89%|████████▉ | 80/90 [00:16<00:01,  5.86it/s] 90%|█████████ | 81/90 [00:17<00:01,  5.76it/s] 91%|█████████ | 82/90 [00:17<00:01,  5.77it/s] 92%|█████████▏| 83/90 [00:17<00:01,  5.79it/s] 93%|█████████▎| 84/90 [00:17<00:01,  5.69it/s] 94%|█████████▍| 85/90 [00:17<00:00,  5.69it/s] 96%|█████████▌| 86/90 [00:17<00:00,  5.85it/s] 97%|█████████▋| 87/90 [00:18<00:00,  5.55it/s] 98%|█████████▊| 88/90 [00:18<00:00,  5.51it/s] 99%|█████████▉| 89/90 [00:18<00:00,  5.05it/s]100%|██████████| 90/90 [00:18<00:00,  5.01it/s]100%|██████████| 90/90 [00:18<00:00,  4.80it/s]
+training @ epoch 0 .. loss = 15.257
+training @ epoch 0 .. loss = 15.278
+training @ epoch 0 .. loss = 15.233
+training @ epoch 0 .. loss = 15.187
+training @ epoch 0 .. loss = 15.153
+training @ epoch 0 .. loss = 15.13
+training @ epoch 0 .. loss = 15.084
+training @ epoch 0 .. loss = 15.092
+training @ epoch 0 .. loss = 14.963
+training @ epoch 0 .. loss = 15.011
+training @ epoch 0 .. loss = 15.062
+training @ epoch 0 .. loss = 14.906
+training @ epoch 0 .. loss = 14.771
+training @ epoch 0 .. loss = 14.699
+training @ epoch 0 .. loss = 14.663
+training @ epoch 0 .. loss = 14.518
+training @ epoch 0 .. loss = 14.704
+training @ epoch 0 .. loss = 14.468
+training @ epoch 0 .. loss = 14.466
+training @ epoch 0 .. loss = 14.251
+training @ epoch 0 .. loss = 14.305
+training @ epoch 0 .. loss = 14.136
+training @ epoch 0 .. loss = 14.456
+training @ epoch 0 .. loss = 14.548
+training @ epoch 0 .. loss = 14.174
+training @ epoch 0 .. loss = 14.78
+training @ epoch 0 .. loss = 14.132
+training @ epoch 0 .. loss = 13.908
+training @ epoch 0 .. loss = 14.11
+training @ epoch 0 .. loss = 13.926
+training @ epoch 0 .. loss = 13.634
+training @ epoch 0 .. loss = 13.854
+training @ epoch 0 .. loss = 13.687
+training @ epoch 0 .. loss = 13.578
+training @ epoch 0 .. loss = 13.841
+training @ epoch 0 .. loss = 13.901
+training @ epoch 0 .. loss = 14.006
+training @ epoch 0 .. loss = 14.439
+training @ epoch 0 .. loss = 13.849
+training @ epoch 0 .. loss = 13.678
+training @ epoch 0 .. loss = 13.661
+training @ epoch 0 .. loss = 14.116
+training @ epoch 0 .. loss = 14.155
+training @ epoch 0 .. loss = 13.489
+training @ epoch 0 .. loss = 13.309
+training @ epoch 0 .. loss = 13.259
+training @ epoch 0 .. loss = 14.064
+training @ epoch 0 .. loss = 13.331
+training @ epoch 0 .. loss = 12.924
+training @ epoch 0 .. loss = 14.041
+training @ epoch 0 .. loss = 14.388
+training @ epoch 0 .. loss = 13.267
+training @ epoch 0 .. loss = 13.437
+training @ epoch 0 .. loss = 13.459
+training @ epoch 0 .. loss = 13.878
+training @ epoch 0 .. loss = 13.12
+training @ epoch 0 .. loss = 13.166
+training @ epoch 0 .. loss = 13.395
+training @ epoch 0 .. loss = 13.488
+training @ epoch 0 .. loss = 13.077
+training @ epoch 0 .. loss = 13.472
+training @ epoch 0 .. loss = 13.539
+training @ epoch 0 .. loss = 12.844
+training @ epoch 0 .. loss = 13.992
+training @ epoch 0 .. loss = 13.398
+training @ epoch 0 .. loss = 13.25
+training @ epoch 0 .. loss = 13.773
+training @ epoch 0 .. loss = 13.003
+training @ epoch 0 .. loss = 13.074
+training @ epoch 0 .. loss = 13.159
+training @ epoch 0 .. loss = 13.996
+training @ epoch 0 .. loss = 12.83
+training @ epoch 0 .. loss = 13.362
+training @ epoch 0 .. loss = 13.509
+training @ epoch 0 .. loss = 13.174
+training @ epoch 0 .. loss = 12.994
+training @ epoch 0 .. loss = 13.227
+training @ epoch 0 .. loss = 13.059
+training @ epoch 0 .. loss = 13.007
+training @ epoch 0 .. loss = 13.404
+training @ epoch 0 .. loss = 12.905
+training @ epoch 0 .. loss = 13.374
+training @ epoch 0 .. loss = 13.051
+training @ epoch 0 .. loss = 13.503
+training @ epoch 0 .. loss = 13.859
+training @ epoch 0 .. loss = 13.456
+training @ epoch 0 .. loss = 13.023
+training @ epoch 0 .. loss = 12.737
+training @ epoch 0 .. loss = 12.829
+training @ epoch 0 .. loss = 12.984
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:01,  8.57it/s] 30%|███       | 3/10 [00:00<00:00, 13.16it/s] 50%|█████     | 5/10 [00:00<00:00, 14.53it/s] 70%|███████   | 7/10 [00:00<00:00, 15.17it/s] 90%|█████████ | 9/10 [00:00<00:00, 15.61it/s]100%|██████████| 10/10 [00:00<00:00, 14.89it/s]
+[	training epoch=0 .. train_loss=13.863
+[	validation epoch=0 .. val_loss=2.254
+validation @ epoch 0 .. loss = 2.03
+validation @ epoch 0 .. loss = 1.9
+validation @ epoch 0 .. loss = 1.763
+validation @ epoch 0 .. loss = 2.68
+validation @ epoch 0 .. loss = 1.792
+validation @ epoch 0 .. loss = 1.838
+validation @ epoch 0 .. loss = 2.419
+validation @ epoch 0 .. loss = 1.635
+validation @ epoch 0 .. loss = 3.784
+validation @ epoch 0 .. loss = 2.699
+
+	*** Saved checkpoint in ../artifacts/baseline/smoke_1epoch/checkpoints/weights_epoch_0.pth.tar ***
+
